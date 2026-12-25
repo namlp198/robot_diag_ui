@@ -1,5 +1,5 @@
-# robot_diag_ui CI. Runs on the SELF-HOSTED WINDOWS RUNNER (labels self.hosted, windows); see _standards/CI-CD.md.
-# Check only: this tool is not released through fwhub (_standards/RELEASE-BUILDS.md). Tests that need a probe or an ELF skip.
+# robot_diag_ui CI. Runs on the SELF-HOSTED WINDOWS RUNNER (labels self.hosted, windows); see foundations/docs/CI-CD.md.
+# Check only: this tool is not released through fwhub (foundations/docs/RELEASE-BUILDS.md). Tests that need a probe or an ELF skip.
 options:
   max-time: 30
 
