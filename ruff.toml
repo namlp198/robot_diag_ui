@@ -1,0 +1,10 @@
+# Copy of foundations/templates/style/ruff.toml - change it there, not in a product repo.
+# Rules: foundations/docs/coding/python.md. Apply to changed files only.
+line-length = 120
+
+[lint]
+# pycodestyle, pyflakes, import order, likely bugs
+select = ["E", "F", "W", "I", "B"]
+# B905: zip(strict=...) needs Python 3.10; some libraries still support 3.8
+# B008: FastAPI code declares parameters with calls in the defaults, also through the product's own helpers; B006 still finds mutable defaults
+ignore = ["B008", "B905"]

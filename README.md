@@ -8,6 +8,10 @@ Status (2026-11-12): spikes S1-S3 and stages D1-D5 are built: daemon, web UI, re
 sweep and gated flashing (decisions 0001-0003). Spike S4 (SWO on the H755) is parked: two loopback runs got no SWO bytes
 (decision 0004). `handoff/latest.md` says what is verified on hardware and what is still open.
 
+## Purpose
+
+Công cụ chẩn đoán vi điều khiển STM32 qua ST-LINK: daemon giữ probe, web UI xem dữ liệu và biểu đồ theo thời gian thực, có khung chat Claude đọc cùng dữ liệu.
+
 ## Layout
 
 | Path | Content |
@@ -85,3 +89,7 @@ time on the Settings page: STM32CubeProgrammer, the ST-LINK driver, the Claude l
 
 Read-only first: no halt, no reset, no memory write while a robot can run its motors. Never open the
 robot's USART3 VCP (shared with the E22 receive path). Details: plan section 6.
+
+## Build and run
+
+Xem `Setup`, `Run` và `Installable app (.exe)` phía trên; kiểm tra trước khi nộp bằng `.\scripts\check.ps1`, đóng gói bằng `.\scripts\build_exe.ps1`.
